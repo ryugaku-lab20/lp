@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>ワーホリ、諦めた理由は？｜英語ゼロからの準備の仕方</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@600&family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F7F8F5;      /* 便箋の白 */
+    --ink:#23262B;        /* 本文 */
+    --ink-soft:#5B616B;   /* 注釈 */
+    --air-blue:#2B5DA8;   /* エアメールの青 */
+    --air-red:#D94A3A;    /* エアメールの赤 */
+    --sky:#E6EFF9;        /* 空色の面 */
+    --cta:#FF7A45;        /* 広告と共通のCTAオレンジ */
+    --stripe: repeating-linear-gradient(-45deg,var(--air-red) 0 14px,#fff 14px 22px,var(--air-blue) 22px 36px,#fff 36px 44px);
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:#E9ECE6;color:var(--ink);font-family:"Zen Maru Gothic",system-ui,sans-serif;font-weight:500;line-height:1.85;font-size:17px}
+  .page{max-width:480px;margin:0 auto;background:var(--paper);min-height:100vh}
+  .pr{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid #DDE1DA;padding:8px 16px;font-size:14px;display:flex;gap:10px;align-items:center}
+  .pr b{background:var(--ink);color:#fff;border-radius:4px;padding:1px 8px;font-size:14px}
+  section{padding:40px 22px}
+  h2{font-family:"Klee One",serif;font-weight:600;font-size:24px;line-height:1.5;margin:0 0 18px;word-break:keep-all;overflow-wrap:anywhere}
+  p{margin:0 0 14px}
+  small,.note{display:block;font-size:12px;line-height:1.6;color:var(--ink-soft);margin-top:6px}
+
+  /* --- ファーストビュー：エアメールの封筒 --- */
+  .fv{padding:0;position:relative}
+  .fv-photo{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+  .envelope{margin:-70px 14px 0;position:relative;background:#fff;padding:26px 20px 22px;border-radius:6px}
+  .envelope::before{content:"";position:absolute;inset:0;border-radius:6px;padding:7px;background:var(--stripe);
+    -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+  .fv h1{font-family:"Klee One",serif;font-weight:600;font-size:clamp(19px,5.4vw,26px);text-wrap:balance;line-height:1.55;margin:0 0 6px;text-align:center}
+  .fv .lead{text-align:center;font-size:15px;color:var(--ink-soft);margin-bottom:18px}
+  .choices{display:grid;gap:10px}
+  .choice{appearance:none;border:2px solid var(--air-blue);background:#fff;color:var(--air-blue);font:inherit;font-weight:700;font-size:17px;
+    padding:13px 16px;border-radius:999px;text-align:left;cursor:pointer;display:flex;gap:10px;align-items:center}
+  .choice::before{content:"";width:18px;height:18px;border-radius:50%;border:2px solid currentColor;flex:none}
+  .choice[aria-pressed="true"]{background:var(--air-blue);color:#fff}
+  .choice[aria-pressed="true"]::before{background:#fff;box-shadow:inset 0 0 0 3px var(--air-blue)}
+  .choice:focus-visible,.cta:focus-visible,summary:focus-visible{outline:3px solid var(--air-red);outline-offset:3px}
+  .answer{min-height:0;font-size:15px;text-align:center;margin:14px 0 0;color:var(--ink)}
+
+  /* --- 共感・問題提起 --- */
+  .empathy p.big{font-size:19px;font-weight:700}
+  .pitfalls{list-style:none;padding:0;margin:0 0 18px}
+  .pitfalls li{padding:12px 0 12px 34px;border-bottom:1px dashed #C9CEC6;position:relative}
+  .pitfalls li::before{content:"×";position:absolute;left:4px;top:10px;color:var(--air-red);font-weight:900;font-size:20px}
+  .problem{background:#fff}
+
+  /* --- 解決策 --- */
+  .solution{background:var(--sky)}
+  .solution img{width:100%;border-radius:6px;display:block;margin:4px 0 18px}
+  .checks{list-style:none;padding:0;margin:0}
+  .checks li{padding:8px 0 8px 30px;position:relative}
+  .checks li::before{content:"";position:absolute;left:4px;top:16px;width:14px;height:8px;border-left:3px solid var(--air-blue);border-bottom:3px solid var(--air-blue);transform:rotate(-45deg)}
+
+  /* --- 実績：搭乗券 --- */
+  .ticket{background:#fff;border-radius:10px;display:grid;grid-template-columns:1fr;overflow:hidden;border:1px solid #D7DCE3;margin-bottom:14px}
+  .ticket .stub{background:var(--air-blue);color:#fff;padding:8px 16px;font-size:13px;font-weight:700}
+  .ticket .body{padding:14px 16px 16px}
+  .ticket .num{font-family:"Zen Maru Gothic";font-weight:900;font-size:40px;line-height:1.2;color:var(--air-blue)}
+  .ticket .label{font-weight:700}
+
+  /* --- お金 --- */
+  .money dl{margin:0}
+  .money dt{font-weight:900;font-size:18px;margin-top:16px}
+  .money dd{margin:4px 0 0}
+
+  /* --- CTA --- */
+  .cta-wrap{text-align:center;padding:30px 22px 34px}
+  .cta-wrap p{font-weight:700}
+  .cta{display:inline-block;width:100%;background:var(--cta);color:#fff;text-decoration:none;font-weight:900;font-size:19px;padding:17px 18px;border-radius:999px;box-shadow:0 4px 0 #D9581F}
+  .cta:active{transform:translateY(3px);box-shadow:0 1px 0 #D9581F}
+  .cta-sub{font-size:13px;font-weight:700;color:var(--air-red);margin-top:10px}
+
+  /* --- 期限 --- */
+  .deadline{background:var(--ink);color:#fff}
+  .deadline h2{color:#fff}
+  .deadline .age{font-size:64px;font-weight:900;line-height:1;margin:6px 0 12px;font-family:"Zen Maru Gothic"}
+  .deadline small{color:#B9BEC6}
+
+  /* --- 利用者の声 --- */
+  .voice{background:#fff;border:1px solid #D7DCE3;border-radius:10px;padding:14px 16px;margin-bottom:12px}
+  .voice .who{font-weight:900;color:var(--air-blue);margin-bottom:4px}
+
+  /* --- 流れ・FAQ --- */
+  .steps{counter-reset:s;list-style:none;padding:0;margin:0 0 26px}
+  .steps li{counter-increment:s;padding:10px 0 10px 46px;position:relative}
+  .steps li::before{content:counter(s);position:absolute;left:0;top:8px;width:32px;height:32px;border-radius:50%;background:var(--air-blue);color:#fff;font-weight:900;display:grid;place-items:center}
+  details{border-top:1px solid #DDE1DA;padding:12px 0}
+  details:last-of-type{border-bottom:1px solid #DDE1DA}
+  summary{font-weight:700;cursor:pointer;list-style:none;position:relative;padding-right:24px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"＋";position:absolute;right:0;top:0;color:var(--air-blue)}
+  details[open] summary::after{content:"－"}
+  details p{margin:8px 0 0}
+
+  footer{padding:26px 22px 90px;font-size:12px;color:var(--ink-soft);background:#fff}
+
+  /* 画面下に固定のCTA */
+  .sticky-cta{transition:transform .25s;transform:translateY(120%);position:fixed;left:0;right:0;bottom:0;z-index:20;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:linear-gradient(transparent,rgba(247,248,245,.96) 30%)}
+  .sticky-cta .cta{max-width:452px;display:block;margin:0 auto;font-size:17px;padding:14px;text-align:center}.sticky-cta.show{transform:none}
+  @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+  html{scroll-behavior:smooth}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="pr"><b>PR</b>本ページはプロモーションを含みます</div>
+
+  <!-- 1. ファーストビュー -->
+  <section class="fv">
+    <img class="fv-photo" src="img/fv_desk.jpg" alt="机の上のパスポートとオーストラリアのガイドブック">
+    <div class="envelope">
+      <h1>海外で暮らしてみたかったのに、<br>諦めた理由って、なんだった？</h1>
+      <p class="lead">当てはまるものをタップしてみてください</p>
+      <div class="choices" role="group" aria-label="諦めた理由">
+        <button class="choice" type="button" aria-pressed="false" data-a="お金のこと、最初に気になりますよね。">お金が足りない</button>
+        <button class="choice" type="button" aria-pressed="false" data-a="英語ゼロからでも、渡航前に準備する方法があります。">英語に自信がない</button>
+        <button class="choice" type="button" aria-pressed="false" data-a="準備はひとりで抱えなくても大丈夫です。">準備がめんどくさそう</button>
+        <button class="choice" type="button" aria-pressed="false" data-a="帰国後のことまで考えるの、大事です。">帰国後の仕事が不安</button>
+      </div>
+      <p class="answer" id="answer" aria-live="polite"></p>
+      <small style="text-align:center">※ワーホリは原則18〜30歳の方が対象です（国により異なります）</small>
+    </div>
+  </section>
+
+  <!-- 2. 共感 -->
+  <section class="empathy" id="empathy">
+    <h2>その気持ち、<br>すごく分かります。</h2>
+    <p>「いつか行きたい」と思いながら、お金・英語・仕事の不安で一歩を踏み出せない人は少なくありません。</p>
+    <p class="big">でも実は、同じ理由で迷っていた人がワーホリに行けている方法があります。</p>
+  </section>
+
+  <!-- 3. 気付き（よくある「もったいない」パターン） -->
+  <section class="problem">
+    <h2>ワーホリでよくある<br>「もったいない」パターン</h2>
+    <ul class="pitfalls">
+      <li>語学学校だけに長く通って、費用がかさむ</li>
+      <li>周りが日本人ばかりで、思ったより英語が伸びない</li>
+      <li>現地で仕事が見つからず、働く経験がないまま帰国</li>
+    </ul>
+    <p>夢カナ留学が1,000人以上の留学・ワーホリ経験者に行ったアンケートでは、「語学学校に通うだけでは英会話は上達しにくい」と答えた人が多くいました。</p>
+    <small>※夢カナ留学が実施した、留学・ワーホリ経験者へのアンケートより</small>
+  </section>
+
+  <!-- 4. 解決策 -->
+  <section class="solution">
+    <h2>語学学校に頼らず、<br>日本で準備してから行く</h2>
+    <img src="img/online_lesson.jpg" alt="自宅でオンライン英会話を受けている様子" style="aspect-ratio:4/3;object-fit:cover">
+    <p>夢カナ留学は、渡航前の準備から現地での仕事探し、帰国後の就職までまとめてサポートしてくれる留学・ワーホリエージェントです。</p>
+    <ul class="checks">
+      <li>渡航前に、留学・ワーホリ向けの英語レッスン「夢カナEnglish」で、現地で働くための英語と面接の練習ができる</li>
+      <li>仕事の探し方・面接での自己PR・英文履歴書までサポート</li>
+      <li>帰国後の就職・転職もサポート（7万5000件以上の求人から紹介）</li>
+      <li>目標や予算に合わせたプランを、無料で提案してもらえる</li>
+    </ul>
+  </section>
+
+  <!-- 5. 実績 -->
+  <section class="stats">
+    <h2>実績</h2>
+    <div class="ticket">
+      <div class="stub">渡航後の就職</div>
+      <div class="body">
+        <div class="label">渡航後3.1週間以内での就職率</div>
+        <div class="num">98.4%</div>
+        <small>※夢カナEnglish中級クラス以上の授業を受講し、2023年9月～2025年6月に渡航した学生のうち、諸条件を満たした学生を対象とした割合です。</small>
+      </div>
+    </div>
+    <div class="ticket">
+      <div class="stub">口コミ</div>
+      <div class="body">
+        <div class="label">Google口コミ評価</div>
+        <div class="num">No.1</div>
+        <small>※Google口コミ評価はレビュー数 × 平均評価で算出した数字です（評価平均：4.8、レビュー数：2,044）。※2025年7月1日時点で、Googleマップにて「留学エージェント」と検索した際に表示された全76社を対象に、レビュー数と評価を調査。</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5.5 CTA（中間） -->
+  <div class="cta-wrap">
+    <p>自分に合うプランがあるか、<br>まずは聞いてみる</p>
+    <a class="cta" href="#AFFILIATE_LINK">無料カウンセリングを予約する</a>
+    <div class="cta-sub">予約はかんたん15秒・オンラインでも相談OK</div>
+  </div>
+
+  <!-- 6. お金 -->
+  <section class="money" style="background:#fff">
+    <h2>「お金がないから無理」と<br>決めつけるのは、<br>まだ早いかも</h2>
+    <dl>
+      <dt>ゼロ留学・ゼロワーホリ</dt>
+      <dd>現地で働いて稼ぎながら、留学費用の回収を目指すスタイルです。
+        <small>※「ゼロ留学・ゼロワーホリ」とは、現地での就業で稼ぎながら、留学費用の回収を目指す留学です。実際に留学費用をすべて現地で回収できた事例も多数ございます。</small></dd>
+      <dt>全額返金保証</dt>
+      <dd>条件を満たした場合に、支払った報酬の全額が返金されます。
+        <small>※夢カナ留学プログラム契約書（別紙）に定める英語学習要件及び現地要件を満たした場合に限り、実費を除き夢カナ留学が受領した報酬の全額を返金いたします。</small></dd>
+      <dt>準備費のサポート</dt>
+      <dd>留学・ワーホリの準備費を最大10万円サポートしています。
+        <small>※留学・ワーホリ準備費として最大10万円をサポートします。対象・条件・支給額は審査基準により異なります。詳しくはスタッフへお問い合わせください。</small></dd>
+    </dl>
+  </section>
+
+  <!-- 7. CTA① -->
+  <div class="cta-wrap">
+    <p>まずは無料カウンセリングで、自分に合うプランを聞いてみる</p>
+    <a class="cta" href="#AFFILIATE_LINK">無料カウンセリングを予約する</a>
+    <div class="cta-sub">予約はかんたん15秒・オンラインでも相談OK</div>
+  </div>
+
+  <!-- 8. 期限 -->
+  <section class="deadline">
+    <h2>ワーホリビザを<br>申請できるのは、原則</h2>
+    <div class="age">30歳まで</div>
+    <p>ワーキングホリデーには年齢制限があります。</p>
+    <small>※年齢は、ビザを申請する時点の年齢です。対象年齢は国により異なります（原則18〜30歳）。</small>
+  </section>
+
+  <!-- 9. 利用者の声 -->
+  <section>
+    <h2>実際に行った人の声</h2>
+    <div class="voice">
+      <div class="who">Sさん（23歳）</div>
+      <p>渡航後すぐにドイツ料理店で働き始め、日本人スタッフとして採用されたのは自分だけだったそうです。</p>
+    </div>
+    <div class="voice">
+      <div class="who">Nさん（25歳・前職は金融業界）</div>
+      <p>カナダ・バンクーバーに留学し、現地のクリニックで美容業界の仕事を経験。留学費用を全額回収できたそうです。</p>
+      <small>※現地での就業で稼ぎながら、留学費用の回収を目指す「ゼロ留学」の事例です。</small>
+    </div>
+    <small>※公式サイトの体験談を要約して掲載しています。感想・結果は個人のものです。</small>
+  </section>
+
+  <!-- 10. 流れ・FAQ -->
+  <section style="background:#fff">
+    <h2>相談から渡航までの流れ</h2>
+    <ol class="steps">
+      <li>無料カウンセリングを予約（かんたん15秒）</li>
+      <li>カウンセリング（新宿オフィスで対面、またはオンライン）</li>
+      <li>あなた専用の留学・ワーホリプランを提案</li>
+    </ol>
+    <h2>よくある質問</h2>
+    <details><summary>英語力ゼロでも大丈夫？</summary><p>渡航前に、留学・ワーホリ向けの英語レッスンで準備できます。</p></details>
+    <details><summary>なんとなく興味がある程度でも相談していい？</summary><p>大丈夫です。まずは話を聞くだけでもOKです。</p></details>
+    <details><summary>カウンセリングを受けたら、必ず契約しないといけない？</summary><p>公式サイトでは「ご契約手続きは、すべてご納得いただいたうえで進めていただきたい」と案内されています。</p></details>
+    <details><summary>どのくらい前から準備したらいい？</summary><p>公式サイトでは、遅くとも出発の6ヶ月前にはエージェントに申し込み、各種手続きの日程を決めるよう案内されています。</p></details>
+  </section>
+
+  <!-- 11. CTA② -->
+  <div class="cta-wrap">
+    <p>ワーホリビザを申請できるのは、原則30歳まで。<br>気になった今のうちに、話だけ聞いてみませんか？</p>
+    <a class="cta" href="#AFFILIATE_LINK">無料カウンセリングを予約する</a>
+    <div class="cta-sub">予約はかんたん15秒・オンラインでも相談OK</div>
+  </div>
+
+  <footer>
+    <p>本ページはプロモーションを含みます。掲載内容は2026年10月時点の情報です。最新の情報は公式サイトでご確認ください。</p>
+    <p>運営者：20代の留学ラボ／お問い合わせ：<a href="https://docs.google.com/forms/d/e/1FAIpQLSdIxozDoNcK-EBZrebPMo35I2_DDrlT8CWpZBJbPKnIH6jgDA/viewform" target="_blank" rel="noopener">お問い合わせフォーム</a></p>
+  </footer>
+</div>
+
+<div class="sticky-cta"><a class="cta" href="#AFFILIATE_LINK">無料カウンセリングを予約する</a></div>
+
+<script>
+  // 下の固定CTAは、ファーストビューを過ぎてから出す
+  const sticky = document.querySelector('.sticky-cta');
+  new IntersectionObserver(([e]) => sticky.classList.toggle('show', !e.isIntersecting))
+    .observe(document.querySelector('.fv'));
+  // 4択：押したものを選択状態にして、ひとこと返し、次の章へ進める
+  const answer = document.getElementById('answer');
+  document.querySelectorAll('.choice').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.choice').forEach(b => b.setAttribute('aria-pressed', 'false'));
+      btn.setAttribute('aria-pressed', 'true');
+      answer.textContent = btn.dataset.a;
+      setTimeout(() => document.getElementById('empathy').scrollIntoView(), 700);
+    });
+  });
+</script>
+</body>
+</html>
